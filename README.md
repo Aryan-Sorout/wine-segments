@@ -1,5 +1,7 @@
 # Can chemistry recover wine cultivars?
 
+[AI & analytics portfolio](https://github.com/Aryan-Sorout/Projects) · Machine learning · Clustering
+
 Three clusters led on silhouette (0.285) and stability (median ARI 0.933). Agreement with cultivar labels reached 0.897. The largest group had below-average alcohol and color intensity.
 
 ![Analysis results](report.png)
